@@ -1,0 +1,28 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "bmr_claude")
+	(generator_version "10.0")
+	(symbol "7447709150"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L" (at -1.27 2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "15uH" (at -1.27 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "7447709150:7447709150" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/7447709150.pdf" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "WE-PD 1210 shielded power inductor 15uH, IR 6.5 A, ISAT 8 A, AEC-Q200, 12x12x10 mm" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "7447709150_0_1"
+			(arc (start -2.54 0) (mid -1.905 0.635) (end -1.27 0) (stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 0) (mid -0.635 0.635) (end 0 0) (stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 0) (mid 0.635 0.635) (end 1.27 0) (stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 0) (mid 1.905 0.635) (end 2.54 0) (stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "7447709150_1_1"
+			(pin passive line (at -3.81 0 0) (length 1.27) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 3.81 0 180) (length 1.27) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
+)

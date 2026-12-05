@@ -1,0 +1,28 @@
+# Only engineering work goes to git: 02_Electronics_PCB and 03_Software.
+# Everything else in the BMR folder stays local (documents live in Google Drive).
+/*
+!/.gitignore
+!/02_Electronics_PCB/
+!/03_Software/
+
+# KiCad local/temporary files
+*.lck
+*-backups/
+.history/
+fp-info-cache
+~*
+_autosave-*
+*.bak
+
+# Office lock files, OS junk
+~$*
+.~lock.*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Yocto build output (rebuilt, many GB)
+03_Software/01_Embedded/build*/
+03_Software/01_Embedded/downloads/
+03_Software/01_Embedded/sstate-cache/
+03_Software/01_Embedded/tmp/

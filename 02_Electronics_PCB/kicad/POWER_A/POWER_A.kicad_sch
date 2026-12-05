@@ -1,0 +1,271 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f24a37b4-4747-518c-83d7-719e3bd7222b")
+	(paper "A3")
+	(title_block
+		(title "Brisingamen Unit B - POWER_A: 12 V x5, 5V, 5V_SENSE, 3V3")
+		(date "2026-11-22")
+		(rev "0.3")
+		(company "BMR Science Team - Brisingamen")
+		(comment 1 "Drawn in KiCad by hand; parts from BMR_components")
+	)
+	(lib_symbols)
+	(text "12 V lines 12VA-12VE: 5 x TPS54560B-Q1 +24V_SW -> 12 V,\nshunt + INA180 per line"
+		(exclude_from_sim no)
+		(at 152 73 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "21f7e669-2102-4cf7-a3cd-e58dc0f1e283")
+	)
+	(text "6VG, 6VH (spare), 5V (MCU), 5V_SENSE (sensors),\n3V3 LDO LP5907"
+		(exclude_from_sim no)
+		(at 27 115 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "4e890bb4-4fc8-42d1-8f16-22f31eeed25b")
+	)
+	(text "16 x RC filter + 2 x ADS7828 (currents of all lines),\nactuator shutdown: EN_ACT (soft) and +24V_SW switch (hard)"
+		(exclude_from_sim no)
+		(at 152 115 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "641e461c-fb12-4bea-8867-26cc35a42047")
+	)
+	(text "Brisingamen Unit B - POWER_A: 12 V x5, 5V, 5V_SENSE, 3V3"
+		(exclude_from_sim no)
+		(at 25 22 0)
+		(effects
+			(font
+				(size 4 4)
+			)
+			(justify left top)
+		)
+		(uuid "7322bdea-dddd-5dce-ad17-0494d7382ba2")
+	)
+	(text "Power board of the stack: rover 24 V in -> protection and INA226 -> +24V -> (+24V_SW) -> 15 TPS54560B-Q1 bucks:\n12 V x 5 (12VA-12VE, pumps / valves / stirrers / lighting / wheel), 6 V x 8 (6VA-6VH, servos, max 2 per line),\n5V (MCU / CM4), 5V_SENSE (sensors only) -> LP5907 -> 3V3 (AS7265x). Every line: 10 mOhm shunt + INA180A1 -> ISENSE_X,\nmeasured by 2 x ADS7828 on I2C (SENSING page). Watchdog lives on the MCU board; POWER only executes the shutdown (EN_ACT soft, +24V_SW hard).\n\nNet names per line X: X_REG = buck output (feedback point), X = after the shunt (to the load),\nFB_X = feedback divider node, ISENSE_X = current signal (INA180 output).\n\nStack: P power, B0 main (CM4), B1 RC, B2 air, B3 sample boxes, B4 liquids - six 2-layer boards, same outline,\nsame four M3 holes, 35 mm standoffs. Stack bus: 2x20 IDC header 2.54 mm on every board, one 40-way ribbon."
+		(exclude_from_sim no)
+		(at 25 32 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "880c1dd9-20da-52cd-af92-b1f048d2f65d")
+	)
+	(text "Rover 24 V input (XT90, fuse, TVS, reverse P-FET, INA226),\nstack buses J421 SIGNAL + J420 POWER, mounting holes"
+		(exclude_from_sim no)
+		(at 27 73 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "dc748cf8-fdaf-49a1-b245-b0be64887b40")
+	)
+	(sheet
+		(at 150 112)
+		(size 110 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a461443-c218-57fe-b5ab-1c80eab7e563")
+		(property "Sheetname" "4 SENSING_SHUTDOWN"
+			(at 150 111.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "outputs.kicad_sch"
+			(at 150 142.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "POWER_A"
+				(path "/f24a37b4-4747-518c-83d7-719e3bd7222b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25 70)
+		(size 110 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ad64206e-d8d0-52de-a774-0799bf18c9b5")
+		(property "Sheetname" "1 PWR_IN_OUT"
+			(at 25 69.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pwr_in.kicad_sch"
+			(at 25 100.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "POWER_A"
+				(path "/f24a37b4-4747-518c-83d7-719e3bd7222b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25 112)
+		(size 110 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c76ac27a-ff59-417d-9c4a-9e3c00ab5a46")
+		(property "Sheetname" "3 REG2"
+			(at 25 111.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "regs3.kicad_sch"
+			(at 25 142.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "POWER_A"
+				(path "/f24a37b4-4747-518c-83d7-719e3bd7222b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 150 70)
+		(size 110 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f5cd733a-3db5-5630-af9b-320d9c561291")
+		(property "Sheetname" "2 REG1"
+			(at 150 69.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "regs1.kicad_sch"
+			(at 150 100.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "POWER_A"
+				(path "/f24a37b4-4747-518c-83d7-719e3bd7222b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

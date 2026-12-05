@@ -1,0 +1,248 @@
+(footprint "IHLP2525CZER6R8M5A"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Vishay IHLP-2525CZ power inductor")
+	(tags "L2F ZIHLP-2525CZ")
+	(property "Reference" "REF**"
+		(at 5.1475 -1.9685 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b9c7a0ee-5fa1-4ede-bde1-c4feed5e67da")
+		(effects
+			(font
+				(size 1.034999 0.96)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "ZIHLP-2525CZ"
+		(at 4.196 -0.223001 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1c5c3b1a-2621-42a9-ba6d-8c427f7173be")
+		(effects
+			(font
+				(size 0.69 0.64)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34824d19-7588-4122-9591-018d797749de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.19)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86bd29ab-5777-4c63-99c2-494c670c85ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.19)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.35 -3.35)
+		(end 3.35 -3.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f29cef1-e01d-4f8a-8932-bbbddd4984af")
+	)
+	(fp_line
+		(start -3.35 -2.1)
+		(end -3.35 -3.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "832de504-e741-4f3a-b3e1-584bb30d4104")
+	)
+	(fp_line
+		(start -3.35 3.35)
+		(end -3.35 2.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d14a6c8-9653-4bd9-b8cf-d5e270567949")
+	)
+	(fp_line
+		(start 3.35 -3.35)
+		(end 3.35 -2.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21994145-1a51-422a-b7f9-558fe6fc8cb8")
+	)
+	(fp_line
+		(start 3.35 2.1)
+		(end 3.35 3.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e48ebc8b-d490-4508-bc9d-40567dbc4543")
+	)
+	(fp_line
+		(start 3.35 3.35)
+		(end -3.35 3.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2c099e0f-e3dd-4664-90b4-a6325027a206")
+	)
+	(fp_line
+		(start -3.35 -3.35)
+		(end -3.35 -3.35)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "9c3c991e-9eb5-4766-9e20-e86c598db778")
+	)
+	(fp_line
+		(start -3.35 -3.35)
+		(end 3.35 -3.35)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "a35dea92-3c50-4ae5-99f2-78c7f3b3eb83")
+	)
+	(fp_line
+		(start -3.35 3.35)
+		(end -3.35 -3.35)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "25ce73c4-40dc-41b3-97ad-e5d6f0ac72a0")
+	)
+	(fp_line
+		(start 3.35 -3.35)
+		(end 3.35 3.35)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "7af34f3b-4936-4321-9667-17d8fbd1d017")
+	)
+	(fp_line
+		(start 3.35 3.35)
+		(end -3.35 3.35)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "ec6022f9-f579-4e46-9602-0a873d9c6ea0")
+	)
+	(fp_line
+		(start -3.25 -3.25)
+		(end -3.25 -3.25)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b501a54c-8dfc-4876-a41d-47ca2eec2291")
+	)
+	(fp_line
+		(start -3.25 -3.25)
+		(end 3.25 -3.25)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "82aafd05-b5ec-498e-a346-fc60ee654ea9")
+	)
+	(fp_line
+		(start -3.25 3.25)
+		(end -3.25 -3.25)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43fc4af1-3f03-4aa2-b97c-7e7bbd38e922")
+	)
+	(fp_line
+		(start 3.25 -3.25)
+		(end 3.25 3.25)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "da823f61-ad09-4f9a-a893-de667e891588")
+	)
+	(fp_line
+		(start 3.25 3.25)
+		(end -3.25 3.25)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "22e5f605-433d-40b0-b4c0-e3106181ad49")
+	)
+	(pad "1" smd rect
+		(at -2.9845 0 90)
+		(size 3.5 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 1)
+		(thermal_bridge_width 0.3)
+		(thermal_bridge_angle 45)
+		(uuid "a863c9e9-f462-4e00-832c-c3f110404bb4")
+	)
+	(pad "2" smd rect
+		(at 2.9845 0 90)
+		(size 3.5 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 1)
+		(thermal_bridge_width 0.3)
+		(thermal_bridge_angle 45)
+		(uuid "e15fc6aa-e5a1-4dad-ba80-17a9e1001419")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../BMR_components/Passives/IHLP2525CZER6R8M5A/IHLP2525CZER6R8M5A.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
