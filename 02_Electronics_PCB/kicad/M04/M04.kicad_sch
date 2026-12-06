@@ -28,7 +28,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "58526a6b-73cc-509a-bc44-ee0d570fda4f")
-		(property "Sheetname" "1 CONTROL"
+		(property "Sheetname" "2 CONTROL"
 			(at 25 69.3 0)
 			(effects
 				(font
@@ -49,7 +49,7 @@
 		(instances
 			(project "M04"
 				(path "/bee9fbf0-cf62-589b-8a69-b77c68842f87"
-					(page "2")
+					(page "3")
 				)
 			)
 		)
@@ -70,7 +70,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "cae1e1b1-bd5e-534b-bda9-715e78a46fca")
-		(property "Sheetname" "2 LOADCELLS"
+		(property "Sheetname" "3 LOADCELLS"
 			(at 150 69.3 0)
 			(effects
 				(font
@@ -91,7 +91,7 @@
 		(instances
 			(project "M04"
 				(path "/bee9fbf0-cf62-589b-8a69-b77c68842f87"
-					(page "3")
+					(page "4")
 				)
 			)
 		)
@@ -112,7 +112,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "45e2684b-6e84-5639-9da0-b98ddbcdaf18")
-		(property "Sheetname" "3 ACTUATORS"
+		(property "Sheetname" "4 ACTUATORS"
 			(at 275 69.3 0)
 			(effects
 				(font
@@ -133,7 +133,7 @@
 		(instances
 			(project "M04"
 				(path "/bee9fbf0-cf62-589b-8a69-b77c68842f87"
-					(page "4")
+					(page "5")
 				)
 			)
 		)
@@ -192,6 +192,48 @@
 			(justify left top)
 		)
 		(uuid "2e3ede97-3461-5326-92c1-ba2e43181efe")
+	)
+	(sheet
+		(at 25 115)
+		(size 110 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f769f446-b78c-4f28-bfac-793296aa86ed")
+		(property "Sheetname" "1 PWR_IN_OUT"
+			(at 25 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pwr_in.kicad_sch"
+			(at 25 145.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "M04"
+				(path "/bee9fbf0-cf62-589b-8a69-b77c68842f87"
+					(page "2")
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"

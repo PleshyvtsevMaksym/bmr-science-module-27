@@ -28,7 +28,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "a49e3bf2-7624-5b58-8496-f30075e71228")
-		(property "Sheetname" "1 CM4"
+		(property "Sheetname" "2 CM4"
 			(at 25 69.3 0)
 			(effects
 				(font
@@ -49,7 +49,7 @@
 		(instances
 			(project "MCU"
 				(path "/00767de2-97ca-5e95-8fba-01e06af2d8d2"
-					(page "2")
+					(page "3")
 				)
 			)
 		)
@@ -70,7 +70,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "ec40a743-b905-57bd-80a1-c191faf2cdea")
-		(property "Sheetname" "2 COMMS"
+		(property "Sheetname" "3 COMMS"
 			(at 150 69.3 0)
 			(effects
 				(font
@@ -91,7 +91,7 @@
 		(instances
 			(project "MCU"
 				(path "/00767de2-97ca-5e95-8fba-01e06af2d8d2"
-					(page "3")
+					(page "4")
 				)
 			)
 		)
@@ -112,7 +112,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "5975e13e-4f69-559a-b599-d188515ce3da")
-		(property "Sheetname" "3 CARRIAGE"
+		(property "Sheetname" "4 CARRIAGE"
 			(at 275 69.3 0)
 			(effects
 				(font
@@ -133,7 +133,7 @@
 		(instances
 			(project "MCU"
 				(path "/00767de2-97ca-5e95-8fba-01e06af2d8d2"
-					(page "4")
+					(page "5")
 				)
 			)
 		)
@@ -154,7 +154,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "acc74f71-4701-57a7-bd80-d2fe639cfca8")
-		(property "Sheetname" "4 STACK"
+		(property "Sheetname" "5 STACK"
 			(at 25 124.3 0)
 			(effects
 				(font
@@ -175,7 +175,7 @@
 		(instances
 			(project "MCU"
 				(path "/00767de2-97ca-5e95-8fba-01e06af2d8d2"
-					(page "5")
+					(page "6")
 				)
 			)
 		)
@@ -245,6 +245,48 @@
 			(justify left top)
 		)
 		(uuid "45c3ba81-7613-588a-8d13-8112336420d3")
+	)
+	(sheet
+		(at 150 125)
+		(size 110 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8015d029-714f-420f-88f5-67d790698700")
+		(property "Sheetname" "1 PWR_IN_OUT"
+			(at 150 124.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pwr_in.kicad_sch"
+			(at 150 155.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MCU"
+				(path "/00767de2-97ca-5e95-8fba-01e06af2d8d2"
+					(page "2")
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"

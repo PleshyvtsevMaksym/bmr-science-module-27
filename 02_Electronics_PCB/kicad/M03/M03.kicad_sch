@@ -28,7 +28,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "f1474616-ebf1-527a-8a76-10ed083edf40")
-		(property "Sheetname" "1 CONTROL"
+		(property "Sheetname" "2 CONTROL"
 			(at 25 69.3 0)
 			(effects
 				(font
@@ -49,7 +49,7 @@
 		(instances
 			(project "M03"
 				(path "/a6ba75f6-9198-53b0-aad2-dee448d79f99"
-					(page "2")
+					(page "3")
 				)
 			)
 		)
@@ -70,7 +70,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "5fca5faf-991a-55d5-a56d-45f9965507b2")
-		(property "Sheetname" "2 PUMPS1"
+		(property "Sheetname" "3 PUMPS1"
 			(at 150 69.3 0)
 			(effects
 				(font
@@ -91,7 +91,7 @@
 		(instances
 			(project "M03"
 				(path "/a6ba75f6-9198-53b0-aad2-dee448d79f99"
-					(page "3")
+					(page "4")
 				)
 			)
 		)
@@ -112,7 +112,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "704338d5-862b-526a-9e5c-446fe4ea484a")
-		(property "Sheetname" "3 PUMPS2"
+		(property "Sheetname" "4 PUMPS2"
 			(at 275 69.3 0)
 			(effects
 				(font
@@ -133,7 +133,7 @@
 		(instances
 			(project "M03"
 				(path "/a6ba75f6-9198-53b0-aad2-dee448d79f99"
-					(page "4")
+					(page "5")
 				)
 			)
 		)
@@ -192,6 +192,48 @@
 			(justify left top)
 		)
 		(uuid "393f6c0c-a83a-5d64-8db5-80ff0db4f7b1")
+	)
+	(sheet
+		(at 25 115)
+		(size 110 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3e44f2e4-3e62-45e4-8c62-644827890ba3")
+		(property "Sheetname" "1 PWR_IN_OUT"
+			(at 25 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pwr_in.kicad_sch"
+			(at 25 145.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "M03"
+				(path "/a6ba75f6-9198-53b0-aad2-dee448d79f99"
+					(page "2")
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"
